@@ -22,11 +22,15 @@ The language supports the following literals:
 
 Operations can be grouped (precedence) using parentheses `(...)`
 
+> *Note: Operators are evaluated from left to right, excluding parentheses `(...)`*
+
 The language supports the following operators:
 
 #### Logical
 
 `and`, `or`
+
+> *Note: `false and`, `true or` are evaluated fast*
 
 #### Equality
 
