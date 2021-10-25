@@ -64,6 +64,8 @@ Returns `true` if the given selector's value contains the `string`. e.g. `brand.
 
 Returns the UNIX timestamp `integer` which is the equivalent of the time that's provided by the `string`. If the given date-time string is not in a recognized format then it evaluates to `false`. The format must be same as `"01/02/2006, 3:04:05 PM"` e.g. `timestamp > datetime("10/19/2021, 6:29:02 PM")`
 
+> *Note: Calling an undefined helper makes the whole expression collapse and evaluate to `false`.*
+
 ### Selectors
 
 Selectors in BFL are JSONPath(s) that refers to the path in a JSON document. In Basenine, every record is a JSON document. Any selector that does not match a path is evaluated to `false`.
