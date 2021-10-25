@@ -62,7 +62,7 @@ Returns `true` if the given selector's value contains the `string`. e.g. `brand.
 
 #### `datetime(string) integer`
 
-Returns the UNIX timestamp `integer` which is the equivalent of the time that's provided by the `string`. If the given date-time string is not in a recognized format then it evaluates to `false`. The format must be same as `"01/02/2006 3:04:05 PM"` e.g. `timestamp > datetime("10/19/2021 6:29:02 PM")`
+Returns the UNIX timestamp `integer` which is the equivalent of the time that's provided by the `string`. If the given date-time string is not in a recognized format then it evaluates to `false`. The format must be same as `"01/02/2006, 3:04:05 PM"` e.g. `timestamp > datetime("10/19/2021, 6:29:02 PM")`
 
 ### Selectors
 
