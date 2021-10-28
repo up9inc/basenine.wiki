@@ -66,6 +66,10 @@ Returns the UNIX timestamp `integer` which is the equivalent of the time that's 
 
 It's equal to the `time.Now().UnixNano() / int64(time.Millisecond)` in Go. e.g. `1635190131000`
 
+#### `limit(integer)`
+
+Limits the number of records that are streamed back as a result of a query. Always evaluates to `true`.
+
 > *Note: Calling an undefined helper makes the whole expression collapse and evaluate to `false`.*
 
 ### Selectors
