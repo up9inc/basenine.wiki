@@ -62,13 +62,17 @@ Returns `true` if the given selector's value contains the `string`. e.g. `brand.
 
 #### `datetime(string) integer`
 
-Returns the UNIX timestamp `integer` which is the equivalent of the time that's provided by the `string`. If the given date-time string is not in a recognized format then it evaluates to `false`. The format must be same as `"01/02/2006, 3:04:05 PM"` e.g. `timestamp > datetime("10/19/2021, 6:29:02 PM")`
+Returns the UNIX timestamp `integer` which is the equivalent of the time that's provided by the `string`. If the given date-time string is not in a recognized format then it evaluates to `false`. The format must be same as `"1/2/2006, 3:04:05 PM"` (`en-US`) e.g. `timestamp > datetime("10/19/2021, 6:29:02 PM")`
 
 It's equal to the `time.Now().UnixNano() / int64(time.Millisecond)` in Go. e.g. `1635190131000`
 
 #### `limit(integer)`
 
 Limits the number of records that are streamed back as a result of a query. Always evaluates to `true`.
+
+#### `rlimit(integer)`
+
+Limits the number of records that are streamed back as a result of a query but in **reverse**. Always evaluates to `true`.
 
 > *Note: Calling an undefined helper makes the whole expression collapse and evaluate to `false`.*
 
