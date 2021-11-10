@@ -16,7 +16,7 @@ The language supports the following literals:
 - Boolean `true` or `false`
 - Number `42`, `3.14` etc.
 - String `"hello world"`
-- Regex `r"prefix*"`
+- Regex `r"prefix.*"`
 
 ### Operators
 
