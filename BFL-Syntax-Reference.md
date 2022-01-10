@@ -78,6 +78,14 @@ Limits the number of records that are streamed back as a result of a query but i
 
 Forces the querying to start from the given **offset**. e.g. `leftOff(100)` skips the first 100 records and starts the querying from 101th record according to the internally tracked offsets in the server. This internally tracked offset is exposed through `leftOff` field of `Metadata`. Calling `leffOff` with a **negative** value like `leftOff(-1)` makes the query start from the latest record in the database.
 
+#### `json()`
+
+A decoding helper that decodes the given field if it's possible. It's used through chain calls and the JSONPath that's wanted to be accessed can be chained to the end like; `response.body.json().brand.name == "Chevrolet"`
+
+#### `redact(string...)`
+
+A record altering helper that takes N number of `string` typed arguments. The arguments are JSONPaths and it replaces the value on each matching path with `[REDACTED]` string.
+
 > *Note: Calling an undefined helper makes the whole expression collapse and evaluate to `false`.*
 
 ### Selectors
