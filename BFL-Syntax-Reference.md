@@ -80,11 +80,17 @@ Forces the querying to start from the given **offset**. e.g. `leftOff(100)` skip
 
 #### `json()`
 
-A decoding helper that decodes the given field if it's possible. It's used through chain calls and the JSONPath that's wanted to be accessed can be chained to the end like; `response.body.json().brand.name == "Chevrolet"`
+A decoding helper that decodes the given JSON field if it's possible. It's used through chain calls and the JSONPath that's wanted to be accessed can be chained to the end like; `response.body.json().brand.name == "Chevrolet"`
+
+#### `xml()`
+
+A decoding helper that decodes the given XML field if it's possible. It's used through chain calls and the dot-notation path that's wanted to be accessed can be chained to the end like; `response.body.xml().brand.name == "Chevrolet"`
 
 #### `redact(string...)`
 
-A record altering helper that takes N number of `string` typed arguments. The arguments are JSONPaths and it replaces the value on each matching path with `[REDACTED]` string.
+A record altering helper that takes N number of `string` typed arguments. The arguments are dot-notation paths and it replaces the value on each matching path with `[REDACTED]` string.
+
+The `json()` and `xml()` helpers are supported inside the arguments of `redact` helper.
 
 > *Note: Calling an undefined helper makes the whole expression collapse and evaluate to `false`.*
 
