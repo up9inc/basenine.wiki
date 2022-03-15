@@ -92,6 +92,10 @@ A record altering helper that takes N number of `string` typed arguments. The ar
 
 The `json()` and `xml()` helpers are supported inside the arguments of `redact` helper.
 
+#### `now()`
+
+Returns the UNIX timestamp integer which is the equivalent of the time now.
+
 > *Note: Calling an undefined helper makes the whole expression collapse and evaluate to `false`.*
 
 ### Selectors
