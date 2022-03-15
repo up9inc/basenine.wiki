@@ -125,3 +125,5 @@ JSON: `{"id":114905,"model":"Camaro","brand":{"name":"Chevrolet"},"year":2021,"s
 JSON: `{"id":114905,"model":"Camaro","brand":{"name":"Chevrolet"},"year":2021,"salesYear":2020}` Filter: `year != salesYear`
 
 > *Note: A selector (JSONPath) that couldn't be found in the JSON document makes the whole expression collapse and evaluate to `false`.*
+
+Please check out [the unit tests](https://github.com/up9inc/basenine/blob/main/server/lib/eval_test.go) of the language for more examples.
