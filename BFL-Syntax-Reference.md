@@ -172,7 +172,7 @@ The wildcard selector can be used to compare two JSON arrays. So, for a JSON lik
 
 Empty arrays are evaluated to `false`, the rest is `true`:
 
-- for a JSON like `{"request":{"path":[{"x":1}, {"x":2}, {"x":3}]}}` the query `request.path.* and true` returns `true`
+- for a JSON like `{"request":{"path":[{"x":1}, {"x":2}, {"x":3}]}}` the query `request.path.*.x and true` returns `true`. The part of the query `request.path.*.x` evaluates to `[1, 2, 3]`.
 - for a JSON like `{"request":{"path":[]}}` the query `request.path.* and true` returns `true`
 
 Please check out [the unit tests](https://github.com/up9inc/basenine/blob/main/server/lib/eval_test.go) of the language for more examples.
