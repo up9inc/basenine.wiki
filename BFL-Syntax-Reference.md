@@ -92,9 +92,37 @@ A record altering helper that takes N number of `string` typed arguments. The ar
 
 The `json()` and `xml()` helpers are supported inside the arguments of `redact` helper.
 
-#### `now()`
+#### `now() integer`
 
-Returns the UNIX timestamp integer which is the equivalent of the time now.
+Returns the UNIX timestamp `integer` which is the equivalent of the time now.
+
+#### `seconds(integer) integer`
+
+Returns the UNIX timestamp `integer` which is the equivalent of the time `integer` seconds before or after from now according to the sign of the argument.
+
+#### `minutes(integer) integer`
+
+Returns the UNIX timestamp `integer` which is the equivalent of the time `integer` minutes before or after from now according to the sign of the argument.
+
+#### `hours(integer) integer`
+
+Returns the UNIX timestamp `integer` which is the equivalent of the time `integer` hours before or after from now according to the sign of the argument.
+
+#### `days(integer) integer`
+
+Returns the UNIX timestamp `integer` which is the equivalent of the time `integer` days before or after from now according to the sign of the argument.
+
+#### `weeks(integer) integer`
+
+Returns the UNIX timestamp `integer` which is the equivalent of the time `integer` weeks before or after from now according to the sign of the argument.
+
+#### `months(integer) integer`
+
+Returns the UNIX timestamp `integer` which is the equivalent of the time `integer` months before or after from now according to the sign of the argument.
+
+#### `years(integer) integer`
+
+Returns the UNIX timestamp `integer` which is the equivalent of the time `integer` years before or after from now according to the sign of the argument.
 
 > *Note: Calling an undefined helper makes the whole expression collapse and evaluate to `false`.*
 
