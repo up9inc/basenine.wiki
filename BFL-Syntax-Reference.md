@@ -70,10 +70,6 @@ It's equal to the `time.Now().UnixNano() / int64(time.Millisecond)` in Go. e.g. 
 
 Limits the number of records that are streamed back as a result of a query. Always evaluates to `true`.
 
-#### `rlimit(integer)`
-
-Limits the number of records that are streamed back as a result of a query but in **reverse**. Always evaluates to `true`.
-
 #### `leftOff(string)`
 
 Forces the querying to start from the given **offset**. e.g. `leftOff("000000000000000000000100")` skips the first 100 records and starts the querying from 101th record according to the internally tracked offsets in the server. This internally tracked offset is exposed through `leftOff` field of `Metadata`. Calling `leffOff` with **latest** special value like `leftOff("latest")` makes the query start from the latest record in the database.
